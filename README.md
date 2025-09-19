@@ -1,0 +1,5 @@
+Esses códigos implementam dois sistemas distintos: o primeiro em **Python** é um sistema de gerenciamento de alunos, enquanto o segundo em **Arduino C++** controla o acendimento de um LED com base na luminosidade ambiente. 
+No código Python, é possível **cadastrar alunos**, armazenando nome, idade e curso em uma lista, **listar todos os alunos cadastrados** e **pesquisar um aluno específico pelo nome**, tudo por meio de um menu interativo que repete as opções até que o usuário escolha sair. 
+Já no código Arduino, um **LED é conectado a um pino digital** e um **sensor LDR a um pino analógico**, permitindo que o LED **acesse quando o ambiente estiver escuro** e **apague quando houver luz suficiente**, utilizando histerese 
+para evitar oscilações próximas aos limites de luminosidade. O valor do LDR é continuamente lido e mostrado no monitor serial, e o estado do LED
+é controlado por uma variável booleana que garante mudanças de estado somente quando os limiares são ultrapassados, tornando o sistema estável e responsivo às variações de luz.
